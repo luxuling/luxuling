@@ -18,21 +18,21 @@ A person who enjoys coding and building things, I enjoy assisting others in thei
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                175 commits         █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
-🌆 Daytime                348 commits         ██████████░░░░░░░░░░░░░░░   38.41 % 
-🌃 Evening                320 commits         █████████░░░░░░░░░░░░░░░░   35.32 % 
-🌙 Night                  63 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+🌞 Morning                184 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+🌆 Daytime                406 commits         ██████████░░░░░░░░░░░░░░░   39.49 % 
+🌃 Evening                363 commits         █████████░░░░░░░░░░░░░░░░   35.31 % 
+🌙 Night                  75 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   92 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-Tuesday                  126 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Wednesday                136 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Thursday                 141 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-Friday                   154 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-Saturday                 150 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Sunday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Monday                   94 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+Tuesday                  143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Wednesday                163 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+Thursday                 150 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Friday                   183 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.80 % 
+Saturday                 180 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+Sunday                   115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
 ```
 
 
@@ -42,20 +42,20 @@ Sunday                   107 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    4 hrs 24 mins       ███████████░░░░░░░░░░░░░░   42.21 % 
-Markdown                 1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-C                        1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-TypeScript               1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Go                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
+Other                    3 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   35.34 % 
+Markdown                 1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+C                        1 hr 16 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+TypeScript               1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Go                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
 
 🔥 Editors: 
-Neovim                   7 hrs 13 mins       █████████████████░░░░░░░░   69.15 % 
-Claude Code              3 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   30.85 % 
+Neovim                   6 hrs 7 mins        █████████████████░░░░░░░░   67.51 % 
+Claude Code              2 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   32.49 % 
 
 💻 Operating System: 
-Linux                    10 hrs 27 mins      █████████████████████████   100.00 % 
+Linux                    9 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 30/11/2026 00:33:19 UTC
+ Last Updated on 01/12/2026 08:38:59 UTC
 <!--END_SECTION:waka-->
