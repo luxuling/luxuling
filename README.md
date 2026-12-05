@@ -42,20 +42,20 @@ Sunday                   107 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    5 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   34.61 % 
-TypeScript               3 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-Markdown                 1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-C                        1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-CSS                      54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+Other                    3 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   41.42 % 
+TypeScript               1 hr 52 mins        █████░░░░░░░░░░░░░░░░░░░░   21.32 % 
+C                        1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+Bash                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
+CSS                      35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
 
 🔥 Editors: 
-Neovim                   10 hrs 34 mins      █████████████████░░░░░░░░   68.08 % 
-Claude Code              4 hrs 57 mins       ████████░░░░░░░░░░░░░░░░░   31.92 % 
+Neovim                   7 hrs 6 mins        ████████████████████░░░░░   80.93 % 
+Claude Code              1 hr 40 mins        █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
 
 💻 Operating System: 
-Linux                    15 hrs 31 mins      █████████████████████████   100.00 % 
+Linux                    8 hrs 46 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 03/12/2026 19:46:33 UTC
+ Last Updated on 05/12/2026 01:07:28 UTC
 <!--END_SECTION:waka-->
