@@ -9,9 +9,9 @@
 
 A person who enjoys coding and building things, I enjoy assisting others in their projects. Let's get in touch!
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C322%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C322%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-214%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-215%20hrs%207%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -42,20 +42,20 @@ Sunday                   107 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               9 hrs 46 mins       ████████████░░░░░░░░░░░░░   46.47 % 
-Other                    4 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
-Rust                     1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
-Astro                    1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
-Go                       59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+TypeScript               7 hrs 10 mins       ███████████░░░░░░░░░░░░░░   43.40 % 
+Other                    2 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Rust                     1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
+Astro                    1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+Go                       59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
 
 🔥 Editors: 
-Claude Code              15 hrs 26 mins      ██████████████████░░░░░░░   73.39 % 
-Neovim                   5 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   26.61 % 
+Claude Code              14 hrs 3 mins       █████████████████████░░░░   85.13 % 
+Neovim                   2 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
 
 💻 Operating System: 
-Linux                    21 hrs 1 min        █████████████████████████   100.00 % 
+Linux                    16 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 10/12/2026 07:45:38 UTC
+ Last Updated on 11/12/2026 09:20:07 UTC
 <!--END_SECTION:waka-->
