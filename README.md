@@ -9,9 +9,9 @@
 
 A person who enjoys coding and building things, I enjoy assisting others in their projects. Let's get in touch!
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C326%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C326%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-218%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-219%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -42,20 +42,21 @@ Sunday                   107 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    55 mins             ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
-Bash                     44 mins             █████░░░░░░░░░░░░░░░░░░░░   18.02 % 
-TypeScript               35 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-Lua                      32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
-Markdown                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Other                    39 mins             █████████░░░░░░░░░░░░░░░░   36.74 % 
+PHP                      28 mins             ███████░░░░░░░░░░░░░░░░░░   26.65 % 
+Go                       16 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.57 % 
+Bash                     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+Lua                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 25 mins       █████████████████████░░░░   83.30 % 
-Neovim                   41 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
+Claude Code              50 mins             ████████████░░░░░░░░░░░░░   47.13 % 
+Neovim                   33 mins             ████████░░░░░░░░░░░░░░░░░   31.09 % 
+OpenCode                 23 mins             █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
 
 💻 Operating System: 
-Linux                    4 hrs 7 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 48 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 17/12/2026 22:19:51 UTC
+ Last Updated on 18/12/2026 22:15:24 UTC
 <!--END_SECTION:waka-->
