@@ -9,9 +9,9 @@
 
 A person who enjoys coding and building things, I enjoy assisting others in their projects. Let's get in touch!
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C326%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C330%20hrs%202%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-219%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-222%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -42,15 +42,20 @@ Sunday                   107 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 5 hrs 30 mins       ██████████████░░░░░░░░░░░   57.21 % 
+TypeScript               2 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+SQL                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Other                    19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Bash                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              9 hrs 20 mins       ████████████████████████░   96.89 % 
+Neovim                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    9 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 26/12/2026 22:11:06 UTC
+ Last Updated on 27/12/2026 22:31:42 UTC
 <!--END_SECTION:waka-->
