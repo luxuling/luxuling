@@ -9,11 +9,11 @@
 
 A person who enjoys coding and building things, I enjoy assisting others in their projects. Let's get in touch!
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C336%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C337%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-236%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -42,21 +42,21 @@ Sunday                   111 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    6 hrs 51 mins       █████████░░░░░░░░░░░░░░░░   37.07 % 
-Markdown                 5 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   27.53 % 
-TypeScript               3 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-Bash                     1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-Dart                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+Other                    7 hrs 10 mins       █████████░░░░░░░░░░░░░░░░   37.56 % 
+Markdown                 5 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   26.69 % 
+TypeScript               3 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
+Bash                     1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Dart                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 59 mins      ███████████████████████░░   91.81 % 
-OpenCode                 55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-Neovim                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Claude Code              17 hrs 24 mins      ███████████████████████░░   91.18 % 
+OpenCode                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+Neovim                   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
 
 💻 Operating System: 
-Linux                    18 hrs 30 mins      █████████████████████████   100.00 % 
+Linux                    19 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 30/12/2026 23:51:04 UTC
+ Last Updated on 31/12/2026 23:47:15 UTC
 <!--END_SECTION:waka-->
